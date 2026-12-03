@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430">
+
+<style>
+  .bg { fill: #ffffff; }
+  .title { font: 700 16px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .subtitle { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+  .axis-label { font: 600 12px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+  .tick { font: 400 11px 'Consolas', monospace; fill: #334155; }
+  .val { font: 600 10.5px 'Consolas', monospace; fill: #0f172a; }
+  .legend { font: 500 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+  .axis { stroke: #475569; stroke-width: 1.4; }
+</style>
+
+<rect class="bg" width="820" height="430" rx="8"/>
+<text class="title" x="28" y="32">Lazy Allocation (16 MiB, CPUS=1): Total Cycle Latency per Iteration (7 AB/BA Pairs)</text>
+<text class="subtitle" x="28" y="50">Bars show 7-pair median ticks/iter (reserve + first touch + shrink); whiskers show Q25–Q75 IQR</text>
+<line class="grid" x1="78" y1="360.0" x2="790" y2="360.0"/>
+<text class="tick" x="68" y="364.0" text-anchor="end">0.00</text>
+<line class="grid" x1="78" y1="301.6" x2="790" y2="301.6"/>
+<text class="tick" x="68" y="305.6" text-anchor="end">0.40</text>
+<line class="grid" x1="78" y1="243.2" x2="790" y2="243.2"/>
+<text class="tick" x="68" y="247.2" text-anchor="end">0.80</text>
+<line class="grid" x1="78" y1="184.8" x2="790" y2="184.8"/>
+<text class="tick" x="68" y="188.8" text-anchor="end">1.20</text>
+<line class="grid" x1="78" y1="126.4" x2="790" y2="126.4"/>
+<text class="tick" x="68" y="130.4" text-anchor="end">1.60</text>
+<line class="grid" x1="78" y1="68.0" x2="790" y2="68.0"/>
+<text class="tick" x="68" y="72.0" text-anchor="end">2.00</text>
+<line class="axis" x1="78" y1="68" x2="78" y2="360"/>
+<line class="axis" x1="78" y1="360" x2="790" y2="360"/>
+<text class="axis-label" transform="translate(22,214.0) rotate(-90)" text-anchor="middle">Ticks per 16 MiB Cycle</text>
+<rect x="78" y="402" width="13" height="13" rx="2" fill="#94a3b8"/>
+<text class="legend" x="97" y="413">Baseline A (Eager)</text>
+<rect x="313" y="402" width="13" height="13" rx="2" fill="#3b82f6"/>
+<text class="legend" x="332" y="413">Impl B (User Lazy)</text>
+<rect x="548" y="402" width="13" height="13" rx="2" fill="#0d9488"/>
+<text class="legend" x="567" y="413">Opt C (Unified Lazy L1)</text>
+<text class="axis-label" x="167.0" y="384" text-anchor="middle">stride=0 (0%)</text>
+<rect x="107.0" y="301.6" width="36" height="58.4" fill="#94a3b8" fill-opacity="0.88" rx="2"/>
+<line x1="125.0" y1="301.6" x2="125.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="120.0" y1="301.6" x2="130.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="125.0" y="295.6" text-anchor="middle">0.40</text>
+<rect x="149.0" y="360.0" width="36" height="1.5" fill="#3b82f6" fill-opacity="0.88" rx="2"/>
+<line x1="167.0" y1="360.0" x2="167.0" y2="360.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="162.0" y1="360.0" x2="172.0" y2="360.0" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="167.0" y="354.0" text-anchor="middle">0.00</text>
+<rect x="191.0" y="360.0" width="36" height="1.5" fill="#0d9488" fill-opacity="0.88" rx="2"/>
+<line x1="209.0" y1="360.0" x2="209.0" y2="360.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="204.0" y1="360.0" x2="214.0" y2="360.0" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="209.0" y="354.0" text-anchor="middle">0.00</text>
+<text class="axis-label" x="345.0" y="384" text-anchor="middle">stride=16 (6.25%)</text>
+<rect x="285.0" y="301.6" width="36" height="58.4" fill="#94a3b8" fill-opacity="0.88" rx="2"/>
+<line x1="303.0" y1="296.7" x2="303.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="298.0" y1="296.7" x2="308.0" y2="296.7" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="303.0" y="290.7" text-anchor="middle">0.40</text>
+<rect x="327.0" y="355.1" width="36" height="4.9" fill="#3b82f6" fill-opacity="0.88" rx="2"/>
+<line x1="345.0" y1="355.1" x2="345.0" y2="355.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="340.0" y1="355.1" x2="350.0" y2="355.1" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="345.0" y="349.1" text-anchor="middle">0.03</text>
+<rect x="369.0" y="355.1" width="36" height="4.9" fill="#0d9488" fill-opacity="0.88" rx="2"/>
+<line x1="387.0" y1="355.1" x2="387.0" y2="355.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="382.0" y1="355.1" x2="392.0" y2="355.1" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="387.0" y="349.1" text-anchor="middle">0.03</text>
+<text class="axis-label" x="523.0" y="384" text-anchor="middle">stride=2 (50%)</text>
+<rect x="463.0" y="301.6" width="36" height="58.4" fill="#94a3b8" fill-opacity="0.88" rx="2"/>
+<line x1="481.0" y1="301.6" x2="481.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="476.0" y1="301.6" x2="486.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="481.0" y="295.6" text-anchor="middle">0.40</text>
+<rect x="505.0" y="313.3" width="36" height="46.7" fill="#3b82f6" fill-opacity="0.88" rx="2"/>
+<line x1="523.0" y1="307.4" x2="523.0" y2="313.3" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="518.0" y1="307.4" x2="528.0" y2="307.4" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="523.0" y="301.4" text-anchor="middle">0.32</text>
+<rect x="547.0" y="307.4" width="36" height="52.6" fill="#0d9488" fill-opacity="0.88" rx="2"/>
+<line x1="565.0" y1="307.4" x2="565.0" y2="310.4" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="560.0" y1="307.4" x2="570.0" y2="307.4" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="565.0" y="301.4" text-anchor="middle">0.36</text>
+<text class="axis-label" x="701.0" y="384" text-anchor="middle">stride=1 (100%)</text>
+<rect x="641.0" y="301.6" width="36" height="58.4" fill="#94a3b8" fill-opacity="0.88" rx="2"/>
+<line x1="659.0" y1="301.6" x2="659.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="654.0" y1="301.6" x2="664.0" y2="301.6" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="659.0" y="295.6" text-anchor="middle">0.40</text>
+<rect x="683.0" y="243.2" width="36" height="116.8" fill="#3b82f6" fill-opacity="0.88" rx="2"/>
+<line x1="701.0" y1="243.2" x2="701.0" y2="246.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="696.0" y1="243.2" x2="706.0" y2="243.2" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="701.0" y="237.2" text-anchor="middle">0.80</text>
+<rect x="725.0" y="243.2" width="36" height="116.8" fill="#0d9488" fill-opacity="0.88" rx="2"/>
+<line x1="743.0" y1="243.2" x2="743.0" y2="243.2" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="738.0" y1="243.2" x2="748.0" y2="243.2" stroke="#0f172a" stroke-width="1.5"/>
+<text class="val" x="743.0" y="237.2" text-anchor="middle">0.80</text>
+</svg>

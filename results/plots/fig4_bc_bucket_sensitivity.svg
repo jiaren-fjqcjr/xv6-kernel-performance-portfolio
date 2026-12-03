@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440">
+
+<style>
+  .bg { fill: #ffffff; }
+  .title { font: 700 16px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .subtitle { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+  .axis-label { font: 600 12px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+  .tick { font: 400 11px 'Consolas', monospace; fill: #334155; }
+  .val { font: 600 10.5px 'Consolas', monospace; fill: #0f172a; }
+  .legend { font: 500 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+  .grid { stroke: #e2e8f0; stroke-width: 1; stroke-dasharray: 3,3; }
+  .axis { stroke: #475569; stroke-width: 1.4; }
+</style>
+
+<rect class="bg" width="840" height="440" rx="8"/>
+<text class="title" x="28" y="32">Buffer Cache Bucket-Count Sensitivity (CPUS=3, 8 Workers, NBUF=30 Fixed)</text>
+<text class="subtitle" x="28" y="50">Spins per 1,000 lock acquires across Hot Independent (16 blks &lt; NBUF) vs. Eviction Churn (48 blks &gt; NBUF)</text>
+<line class="grid" x1="84" y1="368.0" x2="810" y2="368.0"/>
+<text class="tick" x="74" y="372.0" text-anchor="end">0.0</text>
+<line class="grid" x1="84" y1="308.0" x2="810" y2="308.0"/>
+<text class="tick" x="74" y="312.0" text-anchor="end">1571.1</text>
+<line class="grid" x1="84" y1="248.0" x2="810" y2="248.0"/>
+<text class="tick" x="74" y="252.0" text-anchor="end">3142.3</text>
+<line class="grid" x1="84" y1="188.0" x2="810" y2="188.0"/>
+<text class="tick" x="74" y="192.0" text-anchor="end">4713.4</text>
+<line class="grid" x1="84" y1="128.0" x2="810" y2="128.0"/>
+<text class="tick" x="74" y="132.0" text-anchor="end">6284.6</text>
+<line class="grid" x1="84" y1="68.0" x2="810" y2="68.0"/>
+<text class="tick" x="74" y="72.0" text-anchor="end">7855.7</text>
+<line class="axis" x1="84" y1="68" x2="84" y2="368"/>
+<line class="axis" x1="84" y1="368" x2="810" y2="368"/>
+<text class="axis-label" transform="translate(22,218.0) rotate(-90)" text-anchor="middle">Spins per 1,000 bcache Acquires</text>
+<text class="axis-label" x="174.8" y="392" text-anchor="middle">1 Bucket</text>
+<rect x="126.8" y="128.0" width="44" height="240.0" fill="#2563eb" rx="2"/>
+<text class="val" x="148.8" y="122.0" text-anchor="middle">6284.6</text>
+<rect x="178.8" y="360.8" width="44" height="7.2" fill="#ea580c" rx="2"/>
+<text class="val" x="200.8" y="354.8" text-anchor="middle">188.9</text>
+<text class="axis-label" x="356.2" y="392" text-anchor="middle">7 Buckets</text>
+<rect x="308.2" y="360.8" width="44" height="7.2" fill="#2563eb" rx="2"/>
+<text class="val" x="330.2" y="354.8" text-anchor="middle">188.2</text>
+<rect x="360.2" y="363.7" width="44" height="4.3" fill="#ea580c" rx="2"/>
+<text class="val" x="382.2" y="357.7" text-anchor="middle">112.8</text>
+<text class="axis-label" x="537.8" y="392" text-anchor="middle">13 Buckets</text>
+<rect x="489.8" y="367.9" width="44" height="1.5" fill="#2563eb" rx="2"/>
+<text class="val" x="511.8" y="361.9" text-anchor="middle">3.1</text>
+<rect x="541.8" y="367.1" width="44" height="1.5" fill="#ea580c" rx="2"/>
+<text class="val" x="563.8" y="361.1" text-anchor="middle">24.6</text>
+<text class="axis-label" x="719.2" y="392" text-anchor="middle">17 Buckets</text>
+<rect x="671.2" y="368.0" width="44" height="1.5" fill="#2563eb" rx="2"/>
+<text class="val" x="693.2" y="362.0" text-anchor="middle">0.7</text>
+<rect x="723.2" y="367.8" width="44" height="1.5" fill="#ea580c" rx="2"/>
+<text class="val" x="745.2" y="361.8" text-anchor="middle">4.6</text>
+<rect x="84" y="412" width="13" height="13" rx="2" fill="#2563eb"/>
+<text class="legend" x="103" y="423">Hot Working Set (16 blocks &lt; NBUF=30)</text>
+<rect x="394" y="412" width="13" height="13" rx="2" fill="#ea580c"/>
+<text class="legend" x="413" y="423">Eviction &amp; Cross-Bucket Migration (48 blocks &gt; NBUF=30)</text>
+</svg>

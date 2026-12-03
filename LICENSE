@@ -1,0 +1,20 @@
+MIT License (Portfolio Documentation, Benchmark Analytics & Plots)
+
+Copyright (c) 2026 Project Author
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the benchmark analysis scripts, sanitized CSV datasets, SVG figures, and
+architectural documentation in this portfolio directory to deal in the files
+without restriction, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the portfolio materials.
+
+NOTE ON UPSTREAM XV6 & MIT 6.S081 POLICY:
+xv6-riscv is Copyright (c) 2006-2020 Frans Kaashoek, Robert Morris, and Cox
+(MIT PDOS), distributed under the MIT License. In strict compliance with the
+MIT 6.S081 Collaboration Policy (https://pdos.csail.mit.edu/6.S081/2020/general.html),
+no course lab solution source code or patches are included in this public
+portfolio directory.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
